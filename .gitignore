@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+.DS_Store
+
+# Never commit real binaries or builds; tests generate their own headers.
+*.exe
+*.dll
+*.dylib
+*.zip
+*.app/
